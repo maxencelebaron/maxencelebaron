@@ -1,6 +1,6 @@
 # Pako Maxence TEKOU
 
-Master 2 student at MVA (ENS Paris-Saclay), seeking a PhD position starting September 2026.
+PhD student in the [GHOST](https://ghost-team.gitlabpages.inria.fr/) team.
 
 Topics I find compelling: **reinforcement learning / sequential learning**, **optimization**,
 **signal processing / time series**, and **stochastic modeling for ML** (MCMC, diffusion).
